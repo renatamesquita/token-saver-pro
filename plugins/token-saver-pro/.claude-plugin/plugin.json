@@ -1,0 +1,13 @@
+{
+  "name": "token-saver-pro",
+  "version": "1.0.0",
+  "description": "Reduz o uso desnecessário de contexto e tokens: respostas diretas, leitura seletiva de arquivos e alterações pontuais.",
+  "author": {
+    "name": "Renata Mesquita / FOCO AGÊNCIA DIGITAL",
+    "url": "https://focoagenciadigital.com.br/"
+  },
+  "homepage": "https://github.com/renatamesquita/token-saver-pro",
+  "repository": "https://github.com/renatamesquita/token-saver-pro",
+  "license": "MIT",
+  "keywords": ["tokens", "contexto", "produtividade", "pt-br"]
+}

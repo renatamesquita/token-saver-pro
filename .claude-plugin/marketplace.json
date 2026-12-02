@@ -1,0 +1,21 @@
+{
+  "name": "foco-skills",
+  "owner": {
+    "name": "Renata Mesquita / FOCO AGÊNCIA DIGITAL",
+    "url": "https://focoagenciadigital.com.br/"
+  },
+  "metadata": {
+    "description": "Skills gratuitas para Claude criadas pela FOCO AGÊNCIA DIGITAL."
+  },
+  "plugins": [
+    {
+      "name": "token-saver-pro",
+      "source": "./plugins/token-saver-pro",
+      "description": "Reduz o uso desnecessário de contexto e tokens: respostas diretas, leitura seletiva de arquivos e alterações pontuais.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "homepage": "https://github.com/renatamesquita/token-saver-pro",
+      "keywords": ["tokens", "contexto", "produtividade", "pt-br"]
+    }
+  ]
+}
